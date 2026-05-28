@@ -1,0 +1,102 @@
+{
+  "summary": {
+    "total_verses_checked": 100,
+    "api_fetch_failures": 0,
+    "verses_evaluated": 100,
+    "clean_verses": 94,
+    "anomalies_found": 6,
+    "anomaly_rate_percent": 6.0
+  },
+  "anomalies": [
+    {
+      "id": "f2fda362-bc6b-4fe7-a3b1-6bb425ad20a5",
+      "ref_id": "1.1",
+      "chapter": 1,
+      "verse": 10,
+      "issues": [
+        {
+          "field": "transliteration",
+          "issue": "Transliteration mismatch",
+          "similarity_score": 0.9189,
+          "csv_value": "aparyāptaṁ tad asmākaṁ balaṁ bhīṣmābhirakṣitam paryāptaṁ tv idam eteṣāṁ balaṁ bhīmābhirakṣitam",
+          "api_value": "aparyāptaṃ tadasmākaṃ balaṃ bhīṣmābhirakṣitam .\nparyāptaṃ tvidameteṣāṃ balaṃ bhīmābhirakṣitam ||1-10||"
+        }
+      ]
+    },
+    {
+      "id": "6f8c68b8-08ca-43f8-a73c-64bad1c488d8",
+      "ref_id": "1.19",
+      "chapter": 1,
+      "verse": 19,
+      "issues": [
+        {
+          "field": "transliteration",
+          "issue": "Transliteration mismatch",
+          "similarity_score": 0.9149,
+          "csv_value": "sa ghoṣo dhārtarāṣṭrāṇāṁ hṛdayāni vyadārayat nabhaś ca pṛthivīṁ caiva tumulo 'bhyanunādayan",
+          "api_value": "sa ghoṣo dhārtarāṣṭrāṇāṃ hṛdayāni vyadārayat .\nnabhaśca pṛthivīṃ caiva tumulo.abhyanunādayan (lo vyanu)||1-19||"
+        }
+      ]
+    },
+    {
+      "id": "577db39e-c125-4fca-99c2-1fbeefbc8c99",
+      "ref_id": "1.2",
+      "chapter": 1,
+      "verse": 20,
+      "issues": [
+        {
+          "field": "sanskrit",
+          "issue": "Sanskrit text mismatch (possible typo or sandhi error)",
+          "similarity_score": 0.8519,
+          "csv_value": "अथ व्यवस्थितान्दृष्ट्वा धार्तराष्ट्रान् कपिध्वजः | प्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः ||",
+          "api_value": "अथ व्यवस्थितान्दृष्ट्वा धार्तराष्ट्रान् कपिध्वजः |\nप्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः |\nहृषीकेशं तदा वाक्यमिदमाह महीपते ||१-२०||"
+        }
+      ]
+    },
+    {
+      "id": "4180b6ff-9f0e-49c5-a63b-dcb7709d4a7a",
+      "ref_id": "1.21",
+      "chapter": 1,
+      "verse": 21,
+      "issues": [
+        {
+          "field": "sanskrit",
+          "issue": "Sanskrit text mismatch (possible typo or sandhi error)",
+          "similarity_score": 0.7538,
+          "csv_value": "हृषीकेशं तदा वाक्यमिदमाह महीपते | अर्जुन उवाच | सेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ||",
+          "api_value": "अर्जुन उवाच |\nसेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत ||१-२१||"
+        }
+      ]
+    },
+    {
+      "id": "e2041ad4-2d66-4f95-a12c-42ff19ce7a53",
+      "ref_id": "1.44",
+      "chapter": 1,
+      "verse": 44,
+      "issues": [
+        {
+          "field": "sanskrit",
+          "issue": "Sanskrit text mismatch (possible typo or sandhi error)",
+          "similarity_score": 0.9091,
+          "csv_value": "उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन | नरके नियतं वासो भवतीत्यनुशुश्रुम ||",
+          "api_value": "उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन |\nनरके नियतं वासो भवतीत्यनुशुश्रुम (or नरकेऽनियतं) ||१-४४||"
+        }
+      ]
+    },
+    {
+      "id": "436e92dc-a5ff-4a2b-acaf-ba4abef0cfdc",
+      "ref_id": "2.25",
+      "chapter": 2,
+      "verse": 25,
+      "issues": [
+        {
+          "field": "transliteration",
+          "issue": "Transliteration mismatch",
+          "similarity_score": 0.9102,
+          "csv_value": "avyakto 'yam acintyo 'yam avikāryo 'yam ucyate tasmād evaṁ viditvainaṁ nānuśocitum arhasi",
+          "api_value": "avyakto.ayamacintyo.ayamavikāryo.ayamucyate .\ntasmādevaṃ viditvainaṃ nānuśocitumarhasi ||2-25||"
+        }
+      ]
+    }
+  ]
+}
